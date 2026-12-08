@@ -1,0 +1,47 @@
+# Physics Shorts Director · 物理短片导演
+
+Turn one physics question into a short film where the viewer can see what changes and check the result. This skill helps an AI editor design the experiment, camera, formula, captions and sound for each topic.
+
+![A ring rotates in a uniform electric field. Its projected area falls to half at 60 degrees and to zero at 90 degrees.](media/electric-flux.gif)
+
+The ring keeps its size. Viewed along the field, its opening narrows as it turns. At 60° the same field passes through half the projected area. [Download the MP4 with sound](media/electric-flux.mp4) · [Rebuild the example](skills/physics-shorts-director/examples/flux_demo.py)
+
+## Try it in Codex
+
+Paste this into Codex, then start a new chat in the same environment.
+
+```text
+Use $skill-installer to install physics-shorts-director from
+https://github.com/BlueSoul2003/physics-shorts-director/tree/main/skills/physics-shorts-director
+```
+
+```text
+$physics-shorts-director Make a vertical short for secondary students.
+Show why a steeper incline gives a smaller normal force. Deliver an English
+and a Traditional Chinese captioned cut. Use a sound cue that helps me read the scale.
+```
+
+**中文调用**　`$physics-shorts-director 做一支关于 RC 充电的短片，让学生闭上眼也能听出充电越来越慢。交付繁中、英文字幕两版。`
+
+For a project-local install, copy [the skill folder](skills/physics-shorts-director) to `.agents/skills/physics-shorts-director/` in your project. Other assistants that can read Markdown can follow [SKILL.md](skills/physics-shorts-director/SKILL.md) directly. Rendering needs a video tool in the editor’s environment.
+
+## What the editor checks
+
+- Can a viewer answer the opening question by following one visible change? Plan around that moment. A scale, a projected shadow and a set of timed clicks suit different lessons.
+- Do the geometry, readout and formula agree? Check units and an independent calculation at two or more states.
+- Does the film still explain the change when muted? Then play it with sound and check that each cue lands on the action. Watch the exported caption editions at phone size.
+
+The [three worked examples](skills/physics-shorts-director/references/scene-recipes.md) cover an inclined plane, electric flux and RC charging. The animated example uses original procedural graphics and three measurement cues. You can choose your own soundtrack.
+
+## Rebuild the sample
+
+Install Python 3.10 or later, Pillow 10.1 or later, and FFmpeg with H.264 and AAC support. Run from the repository root:
+
+```sh
+python -m pip install "Pillow>=10.1"
+python skills/physics-shorts-director/examples/flux_demo.py ./preview
+```
+
+Open `preview/electric-flux.mp4` and `preview/electric-flux.gif`. The small English-language example demonstrates a measurement shot. For a full episode, the skill covers the script, requested subtitle languages, music selection and final playback review.
+
+[MIT license](LICENSE)
