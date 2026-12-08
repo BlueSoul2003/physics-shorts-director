@@ -6,6 +6,7 @@ Creates a portrait MP4 with three audible checkpoints and a silent GIF preview.
 import argparse
 from array import array
 from functools import lru_cache
+import json
 import math
 from pathlib import Path
 import re
@@ -127,11 +128,13 @@ def write_audio(path):
         sound.writeframes(samples.tobytes())
 
 
-def render(folder):
+def render(folder, sound_handoff=False):
     if not shutil.which("ffmpeg"):
         raise SystemExit("Install FFmpeg and add it to PATH.")
     folder.mkdir(parents=True, exist_ok=True)
     outputs = [folder / "electric-flux.mp4", folder / "electric-flux.gif"]
+    if sound_handoff:
+        outputs.extend([folder / "picture.mp4", folder / "events.json"])
     if any(p.exists() for p in outputs):
         raise SystemExit("Choose a new output folder to preserve existing previews.")
     with tempfile.TemporaryDirectory() as tmp:
@@ -148,6 +151,15 @@ def render(folder):
                    "[a]palettegen=max_colors=96[p];[b][p]paletteuse=dither=bayer")
         subprocess.run(base + ["-filter_complex", palette, "-loop", "0",
                        str(work / outputs[1].name)], check=True)
+        if sound_handoff:
+            subprocess.run(["ffmpeg", "-v", "error", "-nostdin", "-n", "-i",
+                            str(work / "electric-flux.mp4"), "-map", "0:v:0", "-c:v",
+                            "copy", "-an", str(work / "picture.mp4")], check=True)
+            events = [{"t": t, "frame": round(t * FPS), "type": "click",
+                       "angle_degrees": angle} for t, angle in HOLDS]
+            (work / "events.json").write_text(
+                json.dumps({"fps": FPS, "events": events}, indent=2) + "\n",
+                encoding="utf-8")
         for out in outputs:
             shutil.copyfile(work / out.name, out)
 
@@ -155,4 +167,7 @@ def render(folder):
 if __name__ == "__main__":
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument("output_directory", type=Path)
-    render(args.parse_args().output_directory)
+    args.add_argument("--sound-handoff", action="store_true",
+                      help="also export silent picture and timed clicks for a new mix")
+    options = args.parse_args()
+    render(options.output_directory, options.sound_handoff)

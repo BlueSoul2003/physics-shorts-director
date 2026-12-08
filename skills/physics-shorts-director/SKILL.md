@@ -7,6 +7,10 @@ description: Design, render or revise a short vertical physics explainer with ph
 
 Start with the viewer’s question. Identify the one change they can point to on screen to answer it. If continuing a series, inspect the closest accepted clip and any specific feedback. Match what helped the viewer follow the experiment. A new topic gets its own staging, camera and sound.
 
+## Choose the skills the shot needs
+
+Keep one episode timeline. When the user supplies a reference, a recording, or real footage, read the relevant section of [Working with other skills](references/companion-workflows.md). For an existing scientific scene, a shader shot or recorded sound effects, the same guide specifies what to pass between tools. Use a companion if it is available and fits that job. Each route also works with ordinary editing tools. A reference study or a voice repair can end at its own requested deliverable.
+
 ## Build the explanation
 
 1. Pick the apparatus, what stays fixed, what changes and what can be measured. Calculate two states independently with units. Choose the camera axis that exposes the difference. If a moving camera could fake the result, hold it still during the measurement. Mark slow motion, magnification or time compression where interpretation depends on it.
