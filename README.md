@@ -27,6 +27,17 @@ and a Traditional Chinese captioned cut. Use a sound cue that helps me read the 
 
 For a project-local install, copy [the skill folder](skills/physics-shorts-director) to `.agents/skills/physics-shorts-director/` in your project. Other assistants that can read Markdown can follow [SKILL.md](skills/physics-shorts-director/SKILL.md) directly. Rendering needs a video tool in the editor’s environment.
 
+## Bring your own material
+
+| Give the editor | What it can do |
+| --- | --- |
+| A reference clip or screenshot | Show which framing or reveal suits your topic. You choose what to carry into the edit. |
+| An existing simulation or a 3D idea | Check the model and its units, then design a view that lets the viewer see the measurement. |
+| Your experiment footage and narration | Connect the observed reading to an animation, repair difficult words and time the subtitles to your voice. |
+| A sound library | Place a licensed recording on each physical event and deliver a separate effects track. |
+
+You can combine these in one request. For example: “Here is my recording of an RC circuit and my narration. Keep my voice, animate what happens between two meter readings, and let me hear each extra millicoulomb.” The [companion guide](skills/physics-shorts-director/references/companion-workflows.md) describes how to use specialist skills where available and how to do the same work without them.
+
 ## What the editor checks
 
 - Can a viewer answer the opening question by following one visible change? Plan around that moment. A scale, a projected shadow and a set of timed clicks suit different lessons.
