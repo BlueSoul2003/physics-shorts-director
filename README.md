@@ -15,6 +15,8 @@ Use $skill-installer to install physics-shorts-director from
 https://github.com/BlueSoul2003/physics-shorts-director/tree/main/skills/physics-shorts-director
 ```
 
+If the archive download times out, ask the installer to use its Git method (`--method git`).
+
 ```text
 $physics-shorts-director Make a vertical short for secondary students.
 Show why a steeper incline gives a smaller normal force. Deliver an English
