@@ -1,0 +1,34 @@
+﻿1
+00:00:00,000 --> 00:00:03,400
+This spring scale measures how hard
+a 1 kg block presses on the surface.
+
+2
+00:00:03,400 --> 00:00:08,400
+A cord holds the block still.
+It pulls parallel to the ramp.
+
+3
+00:00:08,400 --> 00:00:11,400
+The ramp has turned through 30°.
+The block still weighs 9.8 N.
+
+4
+00:00:11,400 --> 00:00:14,000
+One part pulls downhill.
+The other presses into the scale.
+
+5
+00:00:14,000 --> 00:00:19,700
+The ramp pushes back just enough to
+balance the part pressing into it.
+
+6
+00:00:19,700 --> 00:00:23,500
+The coils are farther apart now.
+Less compression means a smaller force.
+
+7
+00:00:23,500 --> 00:00:29,000
+At 60°, only half the weight acts into
+the ramp. The scale reads 4.9 N.
