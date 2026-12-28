@@ -6,6 +6,12 @@ Turn one physics question into a short film where the viewer can see what change
 
 The ring keeps its size. Viewed along the field, its opening narrows as it turns. At 60° the same field passes through half the projected area. [Download the MP4 with sound](media/electric-flux.mp4) · [Rebuild the example](skills/physics-shorts-director/examples/flux_demo.py)
 
+## Watch a complete episode
+
+**同一個砝碼，讀數會變小？** Watch the [29-second inclined-plane episode](skills/physics-shorts-director/examples/incline/incline.en.mp4). Pause at 13 seconds. The downward component along the ramp is 4.9 N. At 27 seconds, the scale reads 4.9 N. Can you tell which direction each number describes?
+
+This silent study copy keeps the original English picture and captions. The [shot guide](skills/physics-shorts-director/references/episode-review.md) pairs six frames with the English and Traditional Chinese subtitle files. It also shows how to check a new export for missing sound, subtitle timing errors and the wrong version.
+
 ## Try it in Codex
 
 Paste this into Codex, then start a new chat in the same environment.
@@ -57,4 +63,4 @@ python skills/physics-shorts-director/examples/flux_demo.py ./preview
 
 Open `preview/electric-flux.mp4` and `preview/electric-flux.gif`. The small English-language example demonstrates a measurement shot. For a full episode, the skill covers the script, requested subtitle languages, music selection and final playback review.
 
-[MIT license](LICENSE)
+The [MIT license](LICENSE) covers the software. The supplied episode and captions under `examples/incline/` are study references. Obtain the creator's permission before republishing them.
